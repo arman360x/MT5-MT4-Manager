@@ -1,0 +1,55 @@
+{
+  "mt4_accounts": [
+    {
+      "nickname": "MT4 Account 1",
+      "login": "",
+      "password_encrypted": "",
+      "server": "",
+      "terminal_path": "",
+      "enabled": true,
+      "servers_history": []
+    },
+    {
+      "nickname": "MT4 Account 2",
+      "login": "",
+      "password_encrypted": "",
+      "server": "",
+      "terminal_path": "",
+      "enabled": true,
+      "servers_history": []
+    }
+  ],
+  "mt5_accounts": [
+    {
+      "nickname": "MT5 Account 1",
+      "login": "",
+      "password_encrypted": "",
+      "server": "",
+      "terminal_path": "",
+      "enabled": true,
+      "servers_history": []
+    },
+    {
+      "nickname": "MT5 Account 2",
+      "login": "",
+      "password_encrypted": "",
+      "server": "",
+      "terminal_path": "",
+      "enabled": true,
+      "servers_history": []
+    }
+  ],
+  "settings": {
+    "auto_save": true,
+    "launch_delay": 3,
+    "minimize_to_tray": true,
+    "start_with_windows": false,
+    "default_mt4_path": "",
+    "default_mt5_path": "",
+    "window_x": 100,
+    "window_y": 100,
+    "window_width": 900,
+    "window_height": 700,
+    "theme": "dark"
+  }
+}
